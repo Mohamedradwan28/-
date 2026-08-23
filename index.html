@@ -1,496 +1,1738 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>محمد حسيب | محاسب متخصص في المحاسبة الطبية وضريبة القيمة المضافة ZATCA – الدمام، السعودية</title>
-<meta name="description" content="محاسب طبي متخصص في ضريبة القيمة المضافة وZATCA بالسعودية — إقفال شهري، تقارير مالية، وأنظمة Odoo والشامل وبلال سوفتوير. جاهز للعمل فورًا بالدمام أو جدة.">
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<title>Mohamed Mosbah — IT Specialist & Digital Creator</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <style>
-:root{
-  --ink:#101915;
-  --pine:#0E3E33;
-  --pine-2:#17614F;
-  --accent:#FF7A29;
-  --accent-dark:#E8630F;
-  --cream:#F7F5EF;
-  --card:#FFFFFF;
-  --line:#E5E1D8;
-  --sage:#DCEAE2;
-  --green:#10B981;
-  --muted:#5B6660;
-  --shadow:0 14px 40px rgba(16,25,21,.09);
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:'Tajawal',sans-serif;font-size:17.5px;line-height:1.9;color:var(--ink);background:var(--cream);overflow-x:hidden}
-h1,h2,h3,h4{font-family:'Cairo',sans-serif;line-height:1.35}
-img{max-width:100%;display:block}
-a{text-decoration:none;color:inherit}
-.container{max-width:1160px;margin:auto;padding:0 22px}
-section{padding:95px 0;scroll-margin-top:95px}
-::selection{background:var(--accent);color:#fff}
-::-webkit-scrollbar{width:10px}
-::-webkit-scrollbar-track{background:var(--cream)}
-::-webkit-scrollbar-thumb{background:var(--pine);border-radius:10px}
+  :root {
+    --bg: #0a0a0f;
+    --bg-2: #12121a;
+    --surface: rgba(255, 255, 255, 0.03);
+    --surface-2: rgba(255, 255, 255, 0.05);
+    --border: rgba(255, 255, 255, 0.08);
+    --border-hover: rgba(255, 255, 255, 0.18);
+    --text: #ffffff;
+    --text-dim: #a0a0b0;
+    --text-mute: #6b6b7b;
+    --accent-1: #ff6b35;
+    --accent-2: #f7931e;
+    --accent-3: #00d4ff;
+    --accent-4: #a855f7;
+    --accent-5: #10b981;
+    --gradient-1: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+    --gradient-2: linear-gradient(135deg, #00d4ff 0%, #a855f7 100%);
+    --gradient-3: linear-gradient(135deg, #10b981 0%, #00d4ff 100%);
+    --gradient-mesh: radial-gradient(at 20% 30%, rgba(255, 107, 53, 0.15) 0px, transparent 50%),
+                     radial-gradient(at 80% 20%, rgba(0, 212, 255, 0.15) 0px, transparent 50%),
+                     radial-gradient(at 40% 80%, rgba(168, 85, 247, 0.15) 0px, transparent 50%),
+                     radial-gradient(at 90% 90%, rgba(16, 185, 129, 0.1) 0px, transparent 50%);
+  }
 
-/* ===== الهيدر ===== */
-header{position:sticky;top:0;z-index:300;background:rgba(247,245,239,.9);backdrop-filter:blur(12px);border-bottom:1.5px solid var(--line)}
-.nav{display:flex;justify-content:space-between;align-items:center;padding:15px 0}
-.logo{display:flex;align-items:center;gap:12px;font-family:'Cairo';font-weight:900;font-size:20px}
-.logo-mark{width:46px;height:46px;background:var(--pine);color:var(--accent);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:21px;font-weight:900;transition:.3s}
-.logo:hover .logo-mark{background:var(--accent);color:var(--pine);transform:rotate(-6deg)}
-nav ul{display:flex;gap:26px;list-style:none;align-items:center}
-nav a{font-weight:700;font-size:15px;transition:.2s}
-nav a:hover{color:var(--accent-dark)}
-.nav-cta{background:var(--accent);color:var(--ink) !important;padding:11px 26px;border-radius:50px;font-weight:800 !important;box-shadow:0 8px 20px rgba(255,122,41,.35);transition:.25s}
-.nav-cta:hover{background:var(--pine);color:#fff !important;transform:translateY(-2px)}
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
 
-/* ===== الواجهة ===== */
-.hero{padding:75px 0 85px;position:relative;overflow:hidden}
-.hero::before{content:'';position:absolute;top:-140px;left:-140px;width:420px;height:420px;border-radius:50%;background:var(--sage);z-index:0}
-.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:60px;align-items:center}
-.pill{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1.5px solid var(--green);color:#0B8459;font-weight:800;font-size:14px;padding:8px 20px;border-radius:50px;margin-bottom:22px}
-.pill .dot{width:9px;height:9px;background:var(--green);border-radius:50%;animation:pulse 1.8s infinite}
-@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(16,185,129,.5)}50%{box-shadow:0 0 0 8px rgba(16,185,129,0)}}
-.hero h1{font-size:62px;font-weight:900;line-height:1.15;margin-bottom:8px}
-.hero h1 .dot-end{color:var(--accent)}
-.hero-role{display:inline-block;font-size:21px;color:var(--pine);font-weight:800;font-family:'Cairo';border-bottom:4px solid var(--accent);padding-bottom:6px;margin-bottom:20px}
-.hero p{color:var(--muted);font-size:18px;max-width:560px;margin-bottom:30px}
-.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:28px}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:14px;font-weight:800;font-size:16px;font-family:'Cairo';transition:.25s}
-.btn-pine{background:var(--pine);color:#fff;box-shadow:0 12px 28px rgba(14,62,51,.3)}
-.btn-pine:hover{background:var(--pine-2);transform:translateY(-3px)}
-.btn-accent{background:var(--accent);color:var(--ink);box-shadow:0 12px 28px rgba(255,122,41,.35)}
-.btn-accent:hover{background:var(--accent-dark);color:#fff;transform:translateY(-3px)}
-.btn-line{background:#fff;border:2px solid var(--line);color:var(--ink)}
-.btn-line:hover{border-color:var(--pine);transform:translateY(-3px)}
-.hero-chips{display:flex;gap:12px;flex-wrap:wrap}
-.h-chip{background:#fff;border:1.5px solid var(--line);border-radius:50px;padding:9px 18px;font-size:14px;font-weight:700;color:var(--muted)}
-.h-chip i{color:var(--accent-dark);margin-left:7px}
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    overflow-x: hidden;
+    cursor: none;
+    line-height: 1.6;
+  }
 
-/* الصورة */
-.photo-wrap{position:relative}
-.photo-back{position:absolute;inset:0;transform:translate(18px,18px);border-radius:230px 230px 30px 30px;background:var(--accent);z-index:0}
-.photo-frame{position:relative;z-index:1;border-radius:230px 230px 30px 30px;overflow:hidden;border:6px solid #fff;box-shadow:var(--shadow)}
-.photo-frame img{width:100%;height:540px;object-fit:cover;object-position:top}
-.spin-badge{position:absolute;bottom:-28px;left:-28px;width:135px;height:135px;background:var(--pine);border-radius:50%;display:flex;align-items:center;justify-content:center;z-index:3;box-shadow:0 15px 35px rgba(14,62,51,.4)}
-.spin-badge svg{position:absolute;inset:0;animation:spin 16s linear infinite}
-.spin-badge svg text{fill:#fff;font-size:10px;letter-spacing:2.5px;font-weight:700}
-.spin-badge i{color:var(--accent);font-size:28px}
-@keyframes spin{to{transform:rotate(360deg)}}
-.float-card{position:absolute;top:30px;right:-20px;z-index:3;background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:14px 20px;display:flex;gap:12px;align-items:center;font-weight:800;font-size:14px;animation:float 4.5s ease-in-out infinite}
-.float-card i{width:42px;height:42px;border-radius:12px;background:var(--sage);color:var(--pine);display:flex;align-items:center;justify-content:center;font-size:17px}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    opacity: 0.04;
+    pointer-events: none;
+    z-index: 9999;
+    mix-blend-mode: overlay;
+  }
 
-/* الأرقام */
-.stats{background:#fff;border-block:1.5px solid var(--line)}
-.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:45px 0;text-align:center}
-.stat{border-left:1.5px solid var(--line)}
-.stat:last-child{border-left:none}
-.stat-num{font-family:'Cairo';font-size:46px;font-weight:900;color:var(--pine);line-height:1.2}
-.stat-num b{color:var(--accent)}
-.stat-label{font-weight:700;color:var(--muted);font-size:15px}
+  .cursor-dot, .cursor-ring {
+    position: fixed;
+    pointer-events: none;
+    z-index: 10000;
+    border-radius: 50%;
+    transition: transform 0.15s ease-out;
+  }
+  .cursor-dot {
+    width: 6px; height: 6px;
+    background: var(--accent-1);
+    transform: translate(-50%, -50%);
+  }
+  .cursor-ring {
+    width: 40px; height: 40px;
+    border: 1.5px solid rgba(255, 107, 53, 0.5);
+    transform: translate(-50%, -50%);
+    transition: all 0.2s ease-out;
+  }
+  .cursor-ring.hover {
+    width: 60px; height: 60px;
+    background: rgba(255, 107, 53, 0.1);
+    border-color: var(--accent-1);
+  }
 
-/* الشريط المتحرك */
-.marquee{background:var(--pine);overflow:hidden;padding:16px 0}
-.marquee-track{display:flex;width:max-content;animation:scroll 30s linear infinite}
-.marquee span{color:#fff;font-weight:800;font-size:16px;padding:0 22px;white-space:nowrap}
-.marquee b{color:var(--accent)}
-@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(50%)}}
+  #particles {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+  }
 
-/* رؤوس الأقسام */
-.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:55px;flex-wrap:wrap}
-.sec-num{font-family:'Cairo';font-size:80px;font-weight:900;line-height:1;color:transparent;-webkit-text-stroke:2px var(--sage)}
-.sec-label{display:inline-flex;align-items:center;gap:8px;background:var(--sage);color:var(--pine);font-weight:800;font-size:13.5px;padding:8px 18px;border-radius:50px;margin-bottom:14px}
-.sec-title{font-size:40px;font-weight:900}
-.sec-title span{color:var(--accent-dark)}
-.sec-sub{color:var(--muted);font-size:18px;max-width:640px}
+  .loader {
+    position: fixed;
+    inset: 0;
+    background: var(--bg);
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+    transition: opacity 0.8s, visibility 0.8s;
+  }
+  .loader.hidden { opacity: 0; visibility: hidden; }
+  .loader-text {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 3rem;
+    font-weight: 700;
+    background: var(--gradient-1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .loader-bar {
+    width: 200px; height: 2px;
+    background: var(--border);
+    overflow: hidden;
+    border-radius: 2px;
+  }
+  .loader-bar::after {
+    content: '';
+    display: block;
+    width: 0%; height: 100%;
+    background: var(--gradient-1);
+    animation: loading 1.5s ease-out forwards;
+  }
+  @keyframes loading { to { width: 100%; } }
 
-/* خدماتي */
-.srv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.srv-card{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:32px;position:relative;overflow:hidden;transition:.3s}
-.srv-card::before{content:'';position:absolute;top:0;right:0;width:0;height:5px;background:var(--accent);transition:.4s}
-.srv-card:hover{transform:translateY(-7px);box-shadow:var(--shadow);border-color:var(--pine)}
-.srv-card:hover::before{width:100%}
-.srv-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
-.srv-card i{width:56px;height:56px;border-radius:16px;background:var(--sage);color:var(--pine);display:flex;align-items:center;justify-content:center;font-size:23px;transition:.3s}
-.srv-card:hover i{background:var(--accent);color:#fff;transform:rotate(-8deg)}
-.srv-num{font-family:'Cairo';font-weight:900;font-size:20px;color:var(--line)}
-.srv-card h3{font-size:20px;font-weight:900;margin-bottom:8px}
-.srv-card p{color:var(--muted);font-size:15px}
+  nav {
+    position: fixed;
+    top: 20px; left: 50%;
+    transform: translateX(-50%);
+    padding: 12px 25px;
+    background: rgba(10, 10, 15, 0.7);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+  }
 
-/* إنجازاتي */
-#achievements{background:var(--pine);color:#fff}
-#achievements .sec-num{-webkit-text-stroke:2px rgba(255,255,255,.15)}
-#achievements .sec-label{background:rgba(255,255,255,.1);color:#8FE3C0}
-#achievements .sec-title{color:#fff}
-#achievements .sec-sub{color:#BCD8CE}
-.ach-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.ach-card{background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.12);border-radius:20px;padding:28px;display:flex;gap:18px;align-items:flex-start;transition:.3s;backdrop-filter:blur(6px)}
-.ach-card:hover{background:rgba(255,255,255,.1);transform:translateY(-5px);border-color:var(--accent)}
-.ach-card i{width:50px;height:50px;min-width:50px;border-radius:14px;background:var(--accent);color:var(--ink);display:flex;align-items:center;justify-content:center;font-size:20px}
-.ach-card h4{font-size:18px;font-weight:900;margin-bottom:5px}
-.ach-card p{color:#BCD8CE;font-size:14.5px;line-height:1.7}
+  .nav-logo {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .nav-logo .dot {
+    width: 8px; height: 8px;
+    background: var(--accent-1);
+    border-radius: 50%;
+    box-shadow: 0 0 10px var(--accent-1);
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.3); }
+  }
 
-/* الخبرات */
-.exp-card{background:#fff;border:1.5px solid var(--line);border-radius:24px;padding:38px;display:grid;grid-template-columns:130px 1fr;gap:35px;margin-bottom:24px;transition:.3s}
-.exp-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--pine)}
-.exp-year{font-family:'Cairo';font-size:56px;font-weight:900;line-height:1;color:transparent;-webkit-text-stroke:2px var(--accent);padding-top:6px}
-.exp-title{font-size:25px;font-weight:900}
-.exp-company{color:var(--pine-2);font-weight:800;font-size:17px;margin:4px 0 14px}
-.exp-date{display:inline-block;background:var(--sage);color:var(--pine);font-weight:800;font-size:13.5px;padding:7px 18px;border-radius:50px;margin-bottom:16px}
-.exp-card ul{list-style:none}
-.exp-card li{padding-right:28px;position:relative;margin-bottom:9px;font-size:16px}
-.exp-card li::before{content:'✦';position:absolute;right:0;top:0;color:var(--accent);font-size:14px}
+  .nav-links {
+    display: flex;
+    gap: 5px;
+    list-style: none;
+  }
+  .nav-links a {
+    color: var(--text-dim);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 100px;
+    transition: all 0.3s;
+  }
+  .nav-links a:hover {
+    color: var(--text);
+    background: var(--surface-2);
+  }
 
-/* المهارات */
-#skills{background:#fff}
-.skills-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:start}
-.skill-row{margin-bottom:26px}
-.skill-top{display:flex;justify-content:space-between;font-weight:800;margin-bottom:9px}
-.skill-pct{color:var(--accent-dark);font-family:'Cairo';font-weight:900}
-.skill-track{height:12px;background:var(--sage);border-radius:8px;overflow:hidden}
-.skill-fill{height:100%;background:var(--pine);border-radius:8px;width:0;transition:width 1.5s ease;position:relative}
-.skill-fill::after{content:'';position:absolute;left:0;top:50%;transform:translateY(-50%);width:20px;height:20px;background:var(--accent);border:4px solid #fff;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,.2)}
-.tools-title{font-size:21px;font-weight:900;margin-bottom:18px}
-.tools-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:26px}
-.tool{background:var(--cream);border:1.5px solid var(--line);border-radius:16px;padding:18px;text-align:center;font-weight:800;font-size:15px;transition:.25s}
-.tool:hover{background:var(--pine);color:#fff;border-color:var(--pine);transform:translateY(-4px)}
-.tool i{display:block;font-size:25px;color:var(--accent-dark);margin-bottom:8px}
-.tool:hover i{color:var(--accent)}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chip{background:#fff;border:1.5px solid var(--line);border-radius:50px;padding:10px 20px;font-weight:800;font-size:14px;transition:.25s}
-.chip:hover{background:var(--accent);border-color:var(--accent);color:var(--ink);transform:translateY(-2px)}
+  .nav-cta {
+    padding: 8px 18px;
+    background: var(--gradient-1);
+    color: white;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-radius: 100px;
+    transition: all 0.3s;
+  }
+  .nav-cta:hover { transform: scale(1.05); box-shadow: 0 10px 30px rgba(255, 107, 53, 0.4); }
 
-/* طريقة شغلي */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
-.step{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:30px 24px;text-align:center;position:relative;transition:.3s}
-.step:hover{transform:translateY(-7px);box-shadow:var(--shadow);border-color:var(--accent)}
-.step::before{counter-increment:step;content:'0' counter(step);font-family:'Cairo';font-size:44px;font-weight:900;color:var(--sage);display:block;margin-bottom:10px}
-.step:hover::before{color:var(--accent)}
-.step i{font-size:26px;color:var(--pine);margin-bottom:12px}
-.step h4{font-size:18px;font-weight:900;margin-bottom:6px}
-.step p{color:var(--muted);font-size:14px}
+  .menu-toggle { display: none; cursor: pointer; font-size: 1.2rem; }
 
-/* التعليم */
-#education{background:#fff}
-.edu-main{background:var(--pine);border-radius:26px;padding:40px;display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap;color:#fff;margin-bottom:40px;position:relative;overflow:hidden}
-.edu-main::before{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.12) 1.5px,transparent 1.5px);background-size:24px 24px}
-.edu-main h3{font-size:26px;font-weight:900;position:relative}
-.edu-main .org{color:#8FE3C0;font-weight:800;font-size:17px;margin-top:6px;position:relative}
-.edu-year{position:relative;background:var(--accent);color:var(--ink);font-family:'Cairo';font-weight:900;font-size:20px;padding:12px 32px;border-radius:50px}
-.crs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.crs{background:var(--cream);border:1.5px solid var(--line);border-radius:20px;padding:26px;transition:.25s}
-.crs:hover{border-color:var(--accent);transform:translateY(-5px);box-shadow:var(--shadow)}
-.crs i{width:50px;height:50px;border-radius:14px;background:var(--pine);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:14px}
-.crs h4{font-size:17.5px;font-weight:900;margin-bottom:4px}
-.crs .org{color:var(--accent-dark);font-weight:800;font-size:13.5px;margin-bottom:6px}
-.crs p{color:var(--muted);font-size:14px;line-height:1.7}
+  .hero {
+    min-height: 100vh;
+    padding: 140px 5% 80px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: var(--gradient-mesh);
+  }
 
-/* تواصل */
-#contact{background:var(--pine);color:#fff;text-align:center;position:relative;overflow:hidden}
-#contact::before{content:'';position:absolute;top:-100px;right:-100px;width:350px;height:350px;border-radius:50%;background:rgba(255,122,41,.15)}
-#contact::after{content:'';position:absolute;bottom:-120px;left:-120px;width:380px;height:380px;border-radius:50%;background:rgba(255,255,255,.06)}
-#contact .container{position:relative;z-index:1}
-#contact .sec-label{background:rgba(255,255,255,.1);color:#8FE3C0}
-#contact h2{font-size:48px;font-weight:900;margin-bottom:12px}
-#contact h2 span{color:var(--accent)}
-#contact .sub{color:#BCD8CE;font-size:19px;max-width:600px;margin:0 auto 40px}
-.contact-btns{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-bottom:35px}
-.contact-info{display:flex;justify-content:center;gap:32px;flex-wrap:wrap;font-weight:700;font-size:16.5px;color:#D9EDE5}
-.contact-info i{color:var(--accent);margin-left:8px}
+  .hero-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+  }
 
-footer{background:#082A21;color:#7FA89A;text-align:center;padding:26px 0;font-size:14px;font-weight:700}
-footer b{color:#fff}
+  .hero-content {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
 
-.reveal{opacity:0;transform:translateY(28px);transition:.7s ease}
-.reveal.in{opacity:1;transform:none}
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 18px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    font-size: 0.85rem;
+    color: var(--text-dim);
+    margin-bottom: 30px;
+    animation: fadeInUp 0.8s;
+  }
+  .hero-badge .status {
+    width: 8px; height: 8px;
+    background: var(--accent-5);
+    border-radius: 50%;
+    box-shadow: 0 0 10px var(--accent-5);
+    animation: pulse 2s infinite;
+  }
 
-@media(max-width:960px){
-  nav ul{display:none}
-  .hero-grid{grid-template-columns:1fr;gap:60px}
-  .hero h1{font-size:44px}
-  .photo-frame img{height:450px}
-  .stats-grid{grid-template-columns:repeat(2,1fr);gap:25px 0}
-  .stat:nth-child(2){border-left:none}
-  .srv-grid,.crs-grid{grid-template-columns:1fr}
-  .ach-grid,.skills-grid{grid-template-columns:1fr}
-  .steps{grid-template-columns:repeat(2,1fr)}
-  .exp-card{grid-template-columns:1fr;gap:15px;padding:28px}
-  .exp-year{font-size:42px}
-  .sec-title{font-size:31px}
-  #contact h2{font-size:34px}
-  .sec-num{font-size:56px}
-}
+  .hero h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(2.5rem, 7vw, 6rem);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    margin-bottom: 25px;
+    animation: fadeInUp 0.8s 0.1s backwards;
+  }
+
+  .hero h1 .line { display: block; overflow: hidden; }
+  .hero h1 .gradient {
+    background: var(--gradient-1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .hero h1 .outline {
+    -webkit-text-stroke: 2px var(--text);
+    -webkit-text-fill-color: transparent;
+    font-style: italic;
+  }
+
+  .hero-desc {
+    font-size: 1.15rem;
+    color: var(--text-dim);
+    max-width: 600px;
+    margin-bottom: 40px;
+    animation: fadeInUp 0.8s 0.2s backwards;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+    animation: fadeInUp 0.8s 0.3s backwards;
+  }
+
+  .btn {
+    padding: 16px 32px;
+    border-radius: 100px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s;
+    border: none;
+    cursor: none;
+    position: relative;
+    overflow: hidden;
+  }
+  .btn-primary {
+    background: var(--gradient-1);
+    color: white;
+  }
+  .btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 20px 40px rgba(255, 107, 53, 0.4);
+  }
+  .btn-ghost {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text);
+  }
+  .btn-ghost:hover {
+    background: var(--surface-2);
+    border-color: var(--border-hover);
+    transform: translateY(-3px);
+  }
+
+  .hero-social {
+    display: flex;
+    gap: 15px;
+    animation: fadeInUp 0.8s 0.4s backwards;
+  }
+  .hero-social a {
+    width: 45px; height: 45px;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text);
+    text-decoration: none;
+    transition: all 0.3s;
+  }
+  .hero-social a:hover {
+    background: var(--gradient-1);
+    border-color: transparent;
+    transform: translateY(-5px);
+  }
+
+  /* Profile Image */
+  .hero-image {
+    position: relative;
+    animation: fadeInUp 0.8s 0.3s backwards;
+  }
+  .profile-img-container {
+    position: relative;
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+  }
+  .profile-img {
+    width: 100%;
+    height: auto;
+    border-radius: 30px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+    transition: all 0.4s;
+  }
+  .profile-img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 40px 80px rgba(255, 107, 53, 0.3);
+  }
+  .profile-img-bg {
+    position: absolute;
+    inset: -20px;
+    background: var(--gradient-1);
+    border-radius: 40px;
+    opacity: 0.3;
+    filter: blur(40px);
+    z-index: 1;
+    animation: pulse 3s infinite;
+  }
+  .profile-badge {
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--surface);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--border);
+    padding: 15px 30px;
+    border-radius: 100px;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  }
+  .profile-badge-icon {
+    width: 40px; height: 40px;
+    background: var(--gradient-1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+  }
+  .profile-badge-text strong {
+    display: block;
+    font-size: 0.9rem;
+    color: var(--text);
+  }
+  .profile-badge-text span {
+    font-size: 0.75rem;
+    color: var(--text-dim);
+  }
+
+  /* About Section */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+  }
+  .about-text p {
+    color: var(--text-dim);
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+  }
+  .about-text strong {
+    color: var(--accent-1);
+  }
+  .about-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .stat-card {
+    background: var(--surface);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--border);
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    transition: all 0.3s;
+  }
+  .stat-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-1);
+  }
+  .stat-card h3 {
+    font-size: 2.5rem;
+    background: var(--gradient-1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 800;
+    font-family: 'Space Grotesk', sans-serif;
+  }
+  .stat-card p {
+    color: var(--text-dim);
+    font-size: 0.9rem;
+    margin-top: 5px;
+  }
+
+  .marquee-section {
+    padding: 40px 0;
+    overflow: hidden;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    background: var(--bg-2);
+    position: relative;
+    z-index: 2;
+  }
+  .marquee {
+    display: flex;
+    gap: 60px;
+    animation: marquee 30s linear infinite;
+    white-space: nowrap;
+  }
+  .marquee span {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 60px;
+  }
+  .marquee span::after {
+    content: '✦';
+    color: var(--accent-1);
+    font-size: 2rem;
+  }
+  .marquee .outline-text {
+    -webkit-text-stroke: 1.5px var(--text);
+    -webkit-text-fill-color: transparent;
+    font-style: italic;
+  }
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  section {
+    padding: 120px 5%;
+    position: relative;
+    z-index: 2;
+  }
+  .container {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  .section-header {
+    margin-bottom: 70px;
+  }
+  .section-label {
+    font-size: 0.85rem;
+    color: var(--accent-1);
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-weight: 600;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-label::before {
+    content: '';
+    width: 30px; height: 1px;
+    background: var(--accent-1);
+  }
+  .section-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    max-width: 700px;
+  }
+  .section-title .gradient {
+    background: var(--gradient-1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+  }
+
+  .service-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 35px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s;
+    backdrop-filter: blur(10px);
+  }
+  .service-card:hover {
+    border-color: var(--border-hover);
+    transform: translateY(-8px);
+  }
+  .service-card::after {
+    content: '';
+    position: absolute;
+    top: -50%; right: -50%;
+    width: 200%; height: 200%;
+    background: radial-gradient(circle, var(--glow, rgba(255, 107, 53, 0.15)), transparent 40%);
+    opacity: 0;
+    transition: opacity 0.4s;
+  }
+  .service-card:hover::after { opacity: 1; }
+
+  .service-icon {
+    width: 60px; height: 60px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    color: white;
+    margin-bottom: 25px;
+    position: relative;
+    z-index: 1;
+  }
+  .service-card:nth-child(1) .service-icon { background: var(--gradient-1); }
+  .service-card:nth-child(2) .service-icon { background: var(--gradient-2); }
+  .service-card:nth-child(3) .service-icon { background: var(--gradient-3); }
+  .service-card:nth-child(4) .service-icon { background: linear-gradient(135deg, #a855f7, #ec4899); }
+  .service-card:nth-child(5) .service-icon { background: linear-gradient(135deg, #f7931e, #ff6b35); }
+  .service-card:nth-child(6) .service-icon { background: linear-gradient(135deg, #00d4ff, #10b981); }
+
+  .service-card h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+    position: relative;
+    z-index: 1;
+  }
+  .service-card p {
+    color: var(--text-dim);
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 1;
+  }
+  .service-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    position: relative;
+    z-index: 1;
+  }
+  .service-tags span {
+    padding: 4px 10px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    font-size: 0.75rem;
+    color: var(--text-dim);
+  }
+
+  .projects-filter {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+  .filter-btn {
+    padding: 10px 20px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    color: var(--text-dim);
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: none;
+    transition: all 0.3s;
+    font-family: 'Inter', sans-serif;
+  }
+  .filter-btn:hover {
+    background: var(--surface-2);
+    color: var(--text);
+    border-color: var(--border-hover);
+  }
+  .filter-btn.active {
+    background: var(--gradient-1);
+    color: white;
+    border-color: transparent;
+    box-shadow: 0 10px 25px rgba(255, 107, 53, 0.3);
+  }
+
+  .projects-bento {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-auto-rows: 180px;
+    gap: 20px;
+  }
+
+  .project-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 30px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: none;
+  }
+  .project-card:hover {
+    border-color: var(--border-hover);
+    transform: translateY(-5px);
+  }
+
+  .project-card.large { grid-column: span 3; grid-row: span 2; }
+  .project-card.wide { grid-column: span 3; }
+  .project-card.tall { grid-row: span 2; }
+  .project-card.normal { grid-column: span 2; }
+
+  .project-bg {
+    position: absolute;
+    inset: 0;
+    opacity: 0.15;
+    transition: opacity 0.4s;
+  }
+  .project-card:hover .project-bg { opacity: 0.25; }
+
+  .project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    position: relative;
+    z-index: 1;
+  }
+  .project-number {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.8rem;
+    color: var(--text-mute);
+  }
+  .project-arrow {
+    width: 40px; height: 40px;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+    background: rgba(0, 0, 0, 0.3);
+  }
+  .project-card:hover .project-arrow {
+    background: var(--accent-1);
+    border-color: var(--accent-1);
+    transform: rotate(-45deg);
+  }
+
+  .project-content { position: relative; z-index: 1; }
+  .project-tag {
+    display: inline-block;
+    padding: 4px 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    font-size: 0.7rem;
+    color: var(--text-dim);
+    margin-bottom: 12px;
+    font-weight: 500;
+  }
+  .project-card h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    line-height: 1.2;
+  }
+  .project-card.large h3 { font-size: 2rem; }
+  .project-card p {
+    color: var(--text-dim);
+    font-size: 0.9rem;
+  }
+
+  .project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 15px;
+    position: relative;
+    z-index: 1;
+  }
+  .project-tech span {
+    padding: 4px 10px;
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    font-size: 0.7rem;
+    color: var(--text-dim);
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  .project-link {
+    color: var(--accent-1);
+    margin-top: 15px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: all 0.3s;
+  }
+  .project-link:hover {
+    gap: 12px;
+    color: var(--accent-2);
+  }
+
+  .skills-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+  .skill-category {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 35px;
+    transition: all 0.3s;
+  }
+  .skill-category:hover { border-color: var(--border-hover); }
+  .skill-category h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .skill-category h3 i {
+    width: 40px; height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1rem;
+  }
+  .skill-category:nth-child(1) h3 i { background: var(--gradient-1); }
+  .skill-category:nth-child(2) h3 i { background: var(--gradient-2); }
+  .skill-category:nth-child(3) h3 i { background: var(--gradient-3); }
+  .skill-category:nth-child(4) h3 i { background: linear-gradient(135deg, #a855f7, #ec4899); }
+
+  .skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .skill-chip {
+    padding: 10px 16px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    font-size: 0.85rem;
+    color: var(--text-dim);
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .skill-chip:hover {
+    background: rgba(255, 107, 53, 0.1);
+    border-color: var(--accent-1);
+    color: var(--text);
+    transform: translateY(-2px);
+  }
+  .skill-chip i { font-size: 0.9rem; }
+
+  .education-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .education-main {
+    grid-column: span 2;
+  }
+  .education-main-content {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+  }
+  .education-main .service-icon {
+    flex-shrink: 0;
+    background: var(--gradient-1);
+  }
+  .education-main-details {
+    flex: 1;
+  }
+  .education-main-details h3 {
+    font-size: 1.6rem;
+    margin-bottom: 8px;
+  }
+  .education-year {
+    color: var(--accent-1);
+    font-weight: 600;
+    margin-bottom: 15px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.9rem;
+  }
+  .education-university {
+    font-size: 1.05rem;
+    margin-bottom: 15px;
+  }
+  .education-university strong {
+    color: var(--text);
+  }
+  .cert-card h3 {
+    margin-top: 12px;
+  }
+
+  .timeline {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 30px; top: 0; bottom: 0;
+    width: 1px;
+    background: linear-gradient(to bottom, transparent, var(--border), transparent);
+  }
+  .timeline-item {
+    position: relative;
+    padding-left: 80px;
+    margin-bottom: 40px;
+  }
+  .timeline-dot {
+    position: absolute;
+    left: 22px; top: 5px;
+    width: 17px; height: 17px;
+    border-radius: 50%;
+    background: var(--bg);
+    border: 2px solid var(--accent-1);
+    box-shadow: 0 0 0 4px rgba(255, 107, 53, 0.1);
+  }
+  .timeline-year {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.8rem;
+    color: var(--accent-1);
+    margin-bottom: 8px;
+  }
+  .timeline-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 25px;
+    transition: all 0.3s;
+  }
+  .timeline-card:hover {
+    border-color: var(--border-hover);
+    transform: translateX(5px);
+  }
+  .timeline-card h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.2rem;
+    margin-bottom: 6px;
+  }
+  .timeline-card .place {
+    color: var(--text-dim);
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+  }
+  .timeline-card p {
+    color: var(--text-dim);
+    font-size: 0.9rem;
+  }
+
+  .contact {
+    text-align: center;
+    padding: 120px 5%;
+    position: relative;
+    z-index: 2;
+  }
+  .contact-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(2.5rem, 7vw, 5rem);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    margin-bottom: 30px;
+  }
+  .contact-title .gradient {
+    background: var(--gradient-1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .contact-desc {
+    color: var(--text-dim);
+    font-size: 1.15rem;
+    max-width: 600px;
+    margin: 0 auto 40px;
+  }
+  .contact-links {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 40px;
+  }
+  .contact-link {
+    padding: 16px 28px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s;
+  }
+  .contact-link:hover {
+    background: var(--gradient-1);
+    border-color: transparent;
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(255, 107, 53, 0.3);
+  }
+
+  footer {
+    padding: 40px 5%;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    color: var(--text-mute);
+    font-size: 0.85rem;
+    position: relative;
+    z-index: 2;
+  }
+  footer span { color: var(--accent-1); }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (max-width: 900px) {
+    body { cursor: auto; }
+    .cursor-dot, .cursor-ring { display: none; }
+    .btn, .project-card, .filter-btn { cursor: pointer; }
+    .hero-content { grid-template-columns: 1fr; gap: 40px; }
+    .hero-image { order: -1; }
+    .profile-img-container { max-width: 300px; }
+    .about-grid { grid-template-columns: 1fr; }
+    .projects-bento { grid-template-columns: repeat(2, 1fr); grid-auto-rows: auto; }
+    .project-card.large, .project-card.wide, .project-card.tall, .project-card.normal {
+      grid-column: span 2; grid-row: auto;
+    }
+    .skills-wrapper { grid-template-columns: 1fr; }
+    .education-grid { grid-template-columns: 1fr; }
+    .education-main { grid-column: span 1; }
+    .education-main-content { flex-direction: column; }
+    .nav-links { display: none; }
+    .menu-toggle { display: block; }
+    .nav-links.active {
+      display: flex;
+      position: absolute;
+      top: 70px; left: 0; right: 0;
+      flex-direction: column;
+      background: rgba(10, 10, 15, 0.95);
+      backdrop-filter: blur(20px);
+      padding: 20px;
+      border-radius: 24px;
+      border: 1px solid var(--border);
+    }
+    .marquee span { font-size: 2rem; }
+  }
+
+  @media (max-width: 500px) {
+    .projects-bento { grid-template-columns: 1fr; }
+    .project-card.large, .project-card.wide, .project-card.tall, .project-card.normal {
+      grid-column: span 1;
+    }
+    nav { padding: 10px 15px; gap: 10px; }
+    .nav-logo { font-size: 0.95rem; }
+    .nav-cta { padding: 6px 14px; font-size: 0.8rem; }
+    .profile-badge { padding: 10px 20px; }
+    .profile-badge-text strong { font-size: 0.8rem; }
+    .profile-badge-text span { font-size: 0.7rem; }
+  }
 </style>
 </head>
 <body>
 
-<header>
-  <div class="container nav">
-    <div class="logo"><div class="logo-mark">م</div> محمد حسيب</div>
-    <nav>
-      <ul>
-        <li><a href="#services">خدماتي</a></li>
-        <li><a href="#achievements">إنجازاتي</a></li>
-        <li><a href="#experience">خبراتي</a></li>
-        <li><a href="#skills">مهاراتي</a></li>
-        <li><a href="#education">تعليمي</a></li>
-        <li><a href="#contact" class="nav-cta">وظّفني الآن</a></li>
-      </ul>
-    </nav>
+<div class="loader" id="loader">
+  <div class="loader-text">M.M</div>
+  <div class="loader-bar"></div>
+</div>
+
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<canvas id="particles"></canvas>
+
+<nav>
+  <div class="nav-logo"><span class="dot"></span> Mohamed Mosbah</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#projects">Work</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Let's Talk</a>
+  <div class="menu-toggle" onclick="document.getElementById('navLinks').classList.toggle('active')">
+    <i class="fas fa-bars"></i>
   </div>
-</header>
+</nav>
 
 <section class="hero">
-  <div class="container hero-grid">
-    <div>
-      <div class="pill"><span class="dot"></span> متاح للانضمام فورًا — الدمام أو جدة</div>
-      <h1>محمد حسيب<span class="dot-end">.</span></h1>
-      <div class="hero-role">محاسب متخصص في المحاسبة الطبية وضريبة القيمة المضافة</div>
-      <p>أبني الأنظمة المحاسبية من الصفر، وأدير الدورة المحاسبية كاملة للمجمعات الطبية والعيادات في السعودية — من القيد اليومي إلى الإقفال الشهري، وحتى إقرارات ZATCA والتقارير المالية التي تدعم قرار الإدارة.</p>
-      <div class="hero-btns">
-        <a href="tel:0578910883" class="btn btn-pine"><i class="fas fa-phone"></i> اتصل بي</a>
-        <a href="https://wa.me/966578910883" class="btn btn-accent"><i class="fab fa-whatsapp"></i> واتساب</a>
-        <a href="mailto:mohamedhassib6@gmail.com" class="btn btn-line"><i class="fas fa-envelope"></i> راسلني</a>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div>
+        <div class="hero-badge">
+          <span class="status"></span>
+          Available for new projects — Cairo, Egypt
+        </div>
+
+        <h1>
+          <span class="line">IT Specialist &</span>
+          <span class="line"><span class="gradient">Digital Creator</span></span>
+          <span class="line">building <span class="outline">smart</span> solutions</span>
+        </h1>
+
+        <p class="hero-desc">
+          I blend technology, marketing, and creativity to help businesses grow online. From mobile apps & IoT systems to Google Ads, SEO, and social media campaigns — I deliver end-to-end digital solutions.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-bolt"></i> View My Work
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <i class="fas fa-paper-plane"></i> Get in Touch
+          </a>
+        </div>
+
+        <div class="hero-social">
+          <a href="https://www.linkedin.com/in/mohamed-radwan-7b9a37280" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/Mohamedradwan28" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="mailto:mohamedradwan2800@gmail.com"><i class="fas fa-envelope"></i></a>
+          <a href="tel:+201148875106"><i class="fas fa-phone"></i></a>
+        </div>
       </div>
-      <div class="hero-chips">
-        <span class="h-chip"><i class="fas fa-map-marker-alt"></i> الدمام، السعودية</span>
-        <span class="h-chip"><i class="fas fa-mobile-alt"></i> 0578910883</span>
-        <span class="h-chip"><i class="fas fa-envelope"></i> mohamedhassib6@gmail.com</span>
+
+      <div class="hero-image">
+        <div class="profile-img-container">
+          <div class="profile-img-bg"></div>
+          <img src="fast.jpg" alt="Mohamed Mosbah" class="profile-img">
+          <div class="profile-badge">
+            <div class="profile-badge-icon"><i class="fas fa-code"></i></div>
+            <div class="profile-badge-text">
+              <strong>Mohamed Mosbah</strong>
+              <span>IT Specialist & Developer</span>
+            </div>
+          </div>
+        </div>
       </div>
-    </div>
-    <div class="photo-wrap">
-      <div class="photo-back"></div>
-      <div class="photo-frame">
-        <img src="photo.jpg" alt="محمد حسيب" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 540%22><rect fill=%22%230E3E33%22 width=%22400%22 height=%22540%22/><text x=%2250%25%22 y=%2254%25%22 text-anchor=%22middle%22 fill=%22%23FF7A29%22 font-size=%22110%22 font-family=%22Arial%22 font-weight=%22bold%22>م ح</text></svg>'">
-      </div>
-      <div class="spin-badge">
-        <svg viewBox="0 0 100 100">
-          <defs><path id="circ" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
-          <text><textPath href="#circ">MEDICAL ACCOUNTANT ✦ VAT ✦ ZATCA ✦ REPORTS ✦</textPath></text>
-        </svg>
-        <i class="fas fa-star"></i>
-      </div>
-      <div class="float-card"><i class="fas fa-briefcase"></i> خبرة +3 سنوات</div>
     </div>
   </div>
 </section>
 
-<div class="stats">
-  <div class="container stats-grid">
-    <div class="stat"><div class="stat-num">+3</div><div class="stat-label">سنوات خبرة عملية</div></div>
-    <div class="stat"><div class="stat-num">5</div><div class="stat-label">أنظمة محاسبية أتقنها</div></div>
-    <div class="stat"><div class="stat-num">6</div><div class="stat-label">دورات تدريبية متخصصة</div></div>
-    <div class="stat"><div class="stat-num">100<b>%</b></div><div class="stat-label">التزام بالأنظمة الضريبية</div></div>
-  </div>
-</div>
+<section id="about">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label">About Me</div>
+      <h2 class="section-title">Passionate about <span class="gradient">technology & growth</span></h2>
+    </div>
 
-<div class="marquee">
-  <div class="marquee-track">
-    <span>تأسيس الأنظمة المحاسبية <b>✦</b> إقرارات ضريبة القيمة المضافة <b>✦</b> الفوترة الإلكترونية ZATCA <b>✦</b> الإقفال الشهري <b>✦</b> التقارير المالية <b>✦</b> مطابقة التأمين وتمارا <b>✦</b> Odoo <b>✦</b> الشامل <b>✦</b> بلال سوفتوير <b>✦</b></span>
-    <span>تأسيس الأنظمة المحاسبية <b>✦</b> إقرارات ضريبة القيمة المضافة <b>✦</b> الفوترة الإلكترونية ZATCA <b>✦</b> الإقفال الشهري <b>✦</b> التقارير المالية <b>✦</b> مطابقة التأمين وتمارا <b>✦</b> Odoo <b>✦</b> الشامل <b>✦</b> بلال سوفتوير <b>✦</b></span>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>Hi! I'm <strong>Mohamed Mosbah Radwan</strong>, a versatile IT professional based in Cairo, Egypt. I specialize in creating digital solutions that bridge the gap between technology and business growth.</p>
+        <p>With expertise spanning <strong>mobile app development</strong> (Flutter), <strong>IoT systems</strong> (Arduino, Raspberry Pi), and <strong>digital marketing</strong> (Google Ads, Meta Ads, TikTok Ads, SEO), I offer comprehensive solutions for businesses looking to establish a strong digital presence.</p>
+        <p>I graduated from <strong>New Cairo Technological University</strong> with a degree in ICT, specializing in IoT, Embedded Systems, and Mobile Applications. Since then, I've been helping clients transform their ideas into reality through innovative technology and strategic marketing.</p>
+      </div>
+
+      <div class="about-stats reveal">
+        <div class="stat-card">
+          <h3>15+</h3>
+          <p>Projects Completed</p>
+        </div>
+        <div class="stat-card">
+          <h3>3+</h3>
+          <p>Ad Platforms</p>
+        </div>
+        <div class="stat-card">
+          <h3>1</h3>
+          <p>Published App</p>
+        </div>
+        <div class="stat-card">
+          <h3>100%</h3>
+          <p>Passion & Dedication</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee-section">
+  <div class="marquee">
+    <span>Google Ads</span>
+    <span class="outline-text">SEO Expert</span>
+    <span>Meta Ads</span>
+    <span class="outline-text">TikTok Ads</span>
+    <span>Flutter Dev</span>
+    <span class="outline-text">IoT Solutions</span>
+    <span>Google Ads</span>
+    <span class="outline-text">SEO Expert</span>
+    <span>Meta Ads</span>
+    <span class="outline-text">TikTok Ads</span>
+    <span>Flutter Dev</span>
+    <span class="outline-text">IoT Solutions</span>
   </div>
 </div>
 
 <section id="services">
   <div class="container">
-    <div class="sec-head reveal">
-      <div><div class="sec-label"><i class="fas fa-concierge-bell"></i> ماذا أقدّم لك؟</div>
-      <h2 class="sec-title">خدماتي <span>المحاسبية</span></h2></div>
-      <div class="sec-num">01</div>
+    <div class="section-header reveal">
+      <div class="section-label">Services</div>
+      <h2 class="section-title">Everything your business needs to <span class="gradient">grow online</span></h2>
     </div>
-    <div class="srv-grid">
-      <div class="srv-card reveal"><div class="srv-top"><i class="fas fa-cogs"></i><span class="srv-num">/01</span></div><h3>تأسيس الأنظمة المحاسبية</h3><p>بناء الدورة المحاسبية كاملة من الصفر للمجمعات الطبية والعيادات، مع دليل حسابات منظم وضوابط داخلية محكمة.</p></div>
-      <div class="srv-card reveal"><div class="srv-top"><i class="fas fa-file-invoice-dollar"></i><span class="srv-num">/02</span></div><h3>الامتثال الضريبي و ZATCA</h3><p>إعداد وتقديم إقرارات ضريبة القيمة المضافة (15% والصفرية)، وإصدار فواتير إلكترونية متوافقة مع متطلبات الهيئة بدون مخالفات.</p></div>
-      <div class="srv-card reveal"><div class="srv-top"><i class="fas fa-calendar-check"></i><span class="srv-num">/03</span></div><h3>الإقفال الشهري والتسويات</h3><p>تنفيذ قيود الإقفال (الاستحقاقات، المصروفات المدفوعة مقدمًا)، ومطابقة الحسابات البنكية بدقة وفي الموعد.</p></div>
-      <div class="srv-card reveal"><div class="srv-top"><i class="fas fa-chart-line"></i><span class="srv-num">/04</span></div><h3>التقارير المالية</h3><p>تقارير شهرية واضحة ببرنامج Excel تساعد الإدارة على قراءة الأداء واتخاذ القرار بثقة.</p></div>
-      <div class="srv-card reveal"><div class="srv-top"><i class="fas fa-hand-holding-medical"></i><span class="srv-num">/05</span></div><h3>التأمين ومنصات التقسيط</h3><p>إدارة وتسوية مستحقات شركات التأمين ومنصات مثل تمارا، وتسريع تحصيل الإيرادات الطبية.</p></div>
-      <div class="srv-card reveal"><div class="srv-top"><i class="fas fa-users"></i><span class="srv-num">/06</span></div><h3>الموردون والعملاء</h3><p>إدارة حسابات الموردين والعملاء وكشوف الحسابات الشهرية بعلاقة مهنية منظمة.</p></div>
+
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fab fa-google"></i></div>
+        <h3>Google Ads</h3>
+        <p>Targeted search & display campaigns that bring qualified leads and maximize your ROI with data-driven optimization.</p>
+        <div class="service-tags">
+          <span>Search Ads</span><span>Display</span><span>Shopping</span><span>Analytics</span>
+        </div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fab fa-meta"></i></div>
+        <h3>Facebook & Instagram Ads</h3>
+        <p>Scroll-stopping creative campaigns on Meta platforms. From audience targeting to conversion optimization.</p>
+        <div class="service-tags">
+          <span>Meta Ads</span><span>Creative Strategy</span><span>Retargeting</span>
+        </div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fab fa-tiktok"></i></div>
+        <h3>TikTok Ads</h3>
+        <p>Viral-ready campaigns on the fastest-growing platform. Reach Gen Z & Millennials with engaging short-form content.</p>
+        <div class="service-tags">
+          <span>In-Feed Ads</span><span>Spark Ads</span><span>TopView</span>
+        </div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fas fa-search"></i></div>
+        <h3>SEO Optimization</h3>
+        <p>Rank higher on Google with technical SEO, on-page optimization, content strategy, and white-hat link building.</p>
+        <div class="service-tags">
+          <span>Technical SEO</span><span>On-Page</span><span>Keywords</span><span>Backlinks</span>
+        </div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fas fa-mobile-screen"></i></div>
+        <h3>Mobile App Development</h3>
+        <p>Cross-platform mobile apps built with Flutter — beautiful UI, smooth performance, and ready for Play Store.</p>
+        <div class="service-tags">
+          <span>Flutter</span><span>Dart</span><span>Firebase</span><span>APIs</span>
+        </div>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fas fa-microchip"></i></div>
+        <h3>IoT & Smart Solutions</h3>
+        <p>Smart home systems, automation, and embedded solutions that connect hardware with mobile apps seamlessly.</p>
+        <div class="service-tags">
+          <span>Arduino</span><span>Raspberry Pi</span><span>Embedded</span>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="achievements">
+<section id="projects">
   <div class="container">
-    <div class="sec-head reveal">
-      <div><div class="sec-label"><i class="fas fa-trophy"></i> سجلّ النتائج</div>
-      <h2 class="sec-title">إنجازات <span>أفتخر بها</span></h2></div>
-      <div class="sec-num">02</div>
-    </div>
-    <div class="ach-grid">
-      <div class="ach-card reveal"><i class="fas fa-seedling"></i><div><h4>تأسيس نظام محاسبي من الصفر</h4><p>بناء وإدارة الدورة المحاسبية الكاملة لمجمع طبي منذ اليوم الأول للعمل.</p></div></div>
-      <div class="ach-card reveal"><i class="fas fa-shield-alt"></i><div><h4>التزام ضريبي بدون مخالفات</h4><p>تقديم إقرارات ضريبة القيمة المضافة في مواعيدها مع فوترة إلكترونية متوافقة مع ZATCA بالكامل.</p></div></div>
-      <div class="ach-card reveal"><i class="fas fa-handshake"></i><div><h4>تسويات تأمين وتمارا بكفاءة</h4><p>إدارة مستحقات شركات التأمين ومنصات التقسيط ومتابعة التحصيل بما قلّل الفروقات وسرّع الدفعات.</p></div></div>
-      <div class="ach-card reveal"><i class="fas fa-stopwatch"></i><div><h4>إقفال شهري منظم وفي وقته</h4><p>اختصار زمن الإقفال الشهري عبر تسويات دقيقة وقوالب Excel جاهزة للتقارير الإدارية.</p></div></div>
-      <div class="ach-card reveal"><i class="fas fa-search-dollar"></i><div><h4>اجتياز الفحص والمراجعة الضريبية</h4><p>دعم إجراءات الفحص والمراجعة الخارجية بتوثيق كامل ومستندات منظمة وجاهزة.</p></div></div>
-      <div class="ach-card reveal"><i class="fas fa-laptop-medical"></i><div><h4>رقمنة العمل المحاسبي</h4><p>توظيف أنظمة Odoo والشامل وبلال سوفتوير لتقليل الأخطاء اليدوية ورفع كفاءة التشغيل.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="experience">
-  <div class="container">
-    <div class="sec-head reveal">
-      <div><div class="sec-label"><i class="fas fa-briefcase"></i> مسيرتي المهنية</div>
-      <h2 class="sec-title">الخبرات <span>العملية</span></h2></div>
-      <div class="sec-num">03</div>
+    <div class="section-header reveal">
+      <div class="section-label">Selected Work</div>
+      <h2 class="section-title">Projects that <span class="gradient">deliver results</span></h2>
+      <p style="color: var(--text-dim); margin-top: 15px; max-width: 600px;">
+        From mobile apps published on Play Store to IoT systems, digital marketing campaigns, and SEO strategies — here's a showcase of my work across different domains.
+      </p>
     </div>
 
-    <div class="exp-card reveal">
-      <div class="exp-year">25</div>
-      <div>
-        <div class="exp-title">محاسب طبي</div>
-        <div class="exp-company">مجمع شفاء رحيمة الطبي — الدمام، السعودية</div>
-        <div class="exp-date">يناير 2025 — حتى الآن</div>
-        <ul>
-          <li>إدارة الدورة المحاسبية الكاملة للمجال الطبي.</li>
-          <li>إعداد وتقديم إقرارات ضريبة القيمة المضافة (حالات 15% والحالات الصفرية).</li>
-          <li>إصدار ومراجعة فواتير ضريبية متوافقة مع متطلبات هيئة الزكاة والضريبة والجمارك.</li>
-          <li>التعامل مع شركات التأمين ومنصات التقسيط (تمارا وغيرها).</li>
-          <li>تسجيل القيود اليومية للإيرادات والمصروفات والمشتريات والموردين والعملاء.</li>
-          <li>تنفيذ قيود الإقفال الشهري ومطابقة الحسابات البنكية.</li>
-          <li>إعداد تقارير مالية وضريبية ببرنامج Excel لعرضها على الإدارة.</li>
-        </ul>
+    <div class="projects-filter reveal">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+      <button class="filter-btn" data-filter="iot">IoT & Hardware</button>
+      <button class="filter-btn" data-filter="marketing">Digital Marketing</button>
+      <button class="filter-btn" data-filter="web">Web & Backend</button>
+    </div>
+
+    <div class="projects-bento">
+
+      <div class="project-card large reveal" data-category="mobile" style="--glow: rgba(255, 107, 53, 0.2);">
+        <div class="project-bg" style="background: radial-gradient(circle at 80% 20%, rgba(255, 107, 53, 0.3), transparent 50%);"></div>
+        <div class="project-header">
+          <span class="project-number">01 / Featured</span>
+          <div class="project-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="project-content">
+          <span class="project-tag">📱 Live on Google Play</span>
+          <h3>Marked Place</h3>
+          <p>A tourism & discovery mobile app that helps users explore well-known places in Egypt based on their interests. The app ensures users find the right place, at the right price, at the right time — with an integrated admin panel for content management.</p>
+          <div class="project-tech">
+            <span>Flutter</span><span>Firebase</span><span>Dart</span><span>Admin Panel</span>
+          </div>
+          <a href="https://play.google.com/store/apps/details?id=com.market.marked_place" target="_blank" class="project-link">
+            <i class="fab fa-google-play"></i> Download on Play Store <i class="fas fa-arrow-right" style="font-size: 0.8rem;"></i>
+          </a>
+        </div>
       </div>
-    </div>
 
-    <div class="exp-card reveal">
-      <div class="exp-year">24</div>
-      <div>
-        <div class="exp-title">محاسب</div>
-        <div class="exp-company">شركة عمران الجزيرة للمقاولات — جدة، السعودية</div>
-        <div class="exp-date">يناير 2024 — يناير 2025</div>
-        <ul>
-          <li>تسجيل الإيرادات والرواتب والسلف والمصروفات باستخدام نظام Odoo.</li>
-          <li>إعداد كشوف العملاء الشهرية ودعم عمليات المراجعة الخارجية.</li>
-        </ul>
+      <div class="project-card wide reveal" data-category="iot" style="--glow: rgba(16, 185, 129, 0.2);">
+        <div class="project-bg" style="background: radial-gradient(circle at 20% 80%, rgba(16, 185, 129, 0.3), transparent 50%);"></div>
+        <div class="project-header">
+          <span class="project-number">02 / IoT</span>
+          <div class="project-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="project-content">
+          <span class="project-tag">🌱 Graduation Project</span>
+          <h3>Smart Waste Management System</h3>
+          <p>An innovative IoT system built on Raspberry Pi that automates waste classification. Users scan waste via a mobile app, and the system rewards them with points for properly classifying recyclable materials — encouraging eco-friendly behavior through gamification.</p>
+          <div class="project-tech">
+            <span>Raspberry Pi</span><span>Flutter</span><span>IoT</span><span>Mobile App</span>
+          </div>
+        </div>
       </div>
-    </div>
 
-    <div class="exp-card reveal">
-      <div class="exp-year">22</div>
-      <div>
-        <div class="exp-title">خدمة عملاء</div>
-        <div class="exp-company">بنك القاهرة — مصر</div>
-        <div class="exp-date">2022 — 2023</div>
-        <ul>
-          <li>تقديم الدعم للعملاء وضمان جودة الخدمات المصرفية.</li>
-        </ul>
+      <div class="project-card normal reveal" data-category="iot" style="--glow: rgba(0, 212, 255, 0.2);">
+        <div class="project-bg" style="background: radial-gradient(circle at 50% 50%, rgba(0, 212, 255, 0.3), transparent 50%);"></div>
+        <div class="project-header">
+          <span class="project-number">03</span>
+          <div class="project-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="project-content">
+          <span class="project-tag">🏠 Smart Home</span>
+          <h3>SOMAT HOME</h3>
+          <p>IoT-based smart home system using Arduino with a mobile app for remote control. Linux handles advanced automation and system management for essential home appliances.</p>
+          <div class="project-tech">
+            <span>Arduino</span><span>Linux</span><span>Flutter</span>
+          </div>
+        </div>
       </div>
+
+      <div class="project-card normal reveal" data-category="mobile" style="--glow: rgba(168, 85, 247, 0.2);">
+        <div class="project-bg" style="background: radial-gradient(circle at 50% 50%, rgba(168, 85, 247, 0.3), transparent 50%);"></div>
+        <div class="project-header">
+          <span class="project-number">04</span>
+          <div class="project-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="project-content">
+          <span class="project-tag"> E-commerce</span>
+          <h3>الدبرة App</h3>
+          <p>Specialized e-commerce app for selling engineering tools, with a full admin panel controller for managing products, orders, and inventory.</p>
+          <div class="project-tech">
+            <span>Flutter</span><span>Firebase</span><span>Admin Panel</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card tall reveal" data-category="marketing" style="--glow: rgba(247, 147, 30, 0.2);">
+        <div class="project-bg" style="background: radial-gradient(circle at 30% 70%, rgba(247, 147, 30, 0.3), transparent 50%);"></div>
+        <div class="project-header">
+          <span class="project-number">05 / Marketing</span>
+          <div class="project-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="project-content">
+          <span class="project-tag"> Digital Marketing</span>
+          <h3>Multi-Platform Ad Campaigns</h3>
+          <p>Managing high-performance paid advertising campaigns across Google Ads, Meta (Facebook & Instagram), and TikTok. Focused on audience targeting, creative optimization, conversion tracking, and maximizing ROI for clients across various industries.</p>
+          <div class="project-tech">
+            <span>Google Ads</span><span>Meta Ads</span><span>TikTok Ads</span><span>Analytics</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card wide reveal" data-category="marketing" style="--glow: rgba(236, 72, 153, 0.2);">
+        <div class="project-bg" style="background: radial-gradient(circle at 70% 30%, rgba(236, 72, 153, 0.3), transparent 50%);"></div>
+        <div class="project-header">
+          <span class="project-number">06 / SEO</span>
+          <div class="project-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="project-content">
+          <span class="project-tag">🔍 SEO Optimization</span>
+          <h3>SEO Strategy & Implementation</h3>
+          <p>Executing comprehensive SEO strategies including technical SEO audits, on-page optimization, keyword research, content strategy, and white-hat link building. Helping businesses rank higher on Google and drive organic traffic that converts.</p>
+          <div class="project-tech">
+            <span>Technical SEO</span><span>On-Page</span><span>Keywords</span><span>Backlinks</span><span>Analytics</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card normal reveal" data-category="web" style="--glow: rgba(0, 212, 255, 0.2);">
+        <div class="project-bg" style="background: radial-gradient(circle at 50% 50%, rgba(0, 212, 255, 0.3), transparent 50%);"></div>
+        <div class="project-header">
+          <span class="project-number">07</span>
+          <div class="project-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="project-content">
+          <span class="project-tag">🛍️ Full Stack</span>
+          <h3>E-commerce Shopping App</h3>
+          <p>Complete shopping mobile app with Flutter frontend, PHP backend, and MySQL database — integrated with Firebase for real-time features.</p>
+          <div class="project-tech">
+            <span>Flutter</span><span>PHP</span><span>MySQL</span><span>Firebase</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card normal reveal" data-category="mobile" style="--glow: rgba(16, 185, 129, 0.2);">
+        <div class="project-bg" style="background: radial-gradient(circle at 50% 50%, rgba(16, 185, 129, 0.3), transparent 50%);"></div>
+        <div class="project-header">
+          <span class="project-number">08</span>
+          <div class="project-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="project-content">
+          <span class="project-tag">💬 Chat App</span>
+          <h3>WhatsApp Clone</h3>
+          <p>Full-featured chat application built with Flutter and private API, replicating core WhatsApp functionality including real-time messaging.</p>
+          <div class="project-tech">
+            <span>Flutter</span><span>REST API</span><span>Real-time</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card normal reveal" data-category="web" style="--glow: rgba(255, 107, 53, 0.2);">
+        <div class="project-bg" style="background: radial-gradient(circle at 50% 50%, rgba(255, 107, 53, 0.3), transparent 50%);"></div>
+        <div class="project-header">
+          <span class="project-number">09 / Freelance</span>
+          <div class="project-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="project-content">
+          <span class="project-tag">📦 Desktop App</span>
+          <h3>Order Delivery System</h3>
+          <p>Desktop application for order delivery management built with Flutter and private API — developed as a freelance project for a client.</p>
+          <div class="project-tech">
+            <span>Flutter</span><span>Private API</span><span>Desktop</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card normal reveal" data-category="iot" style="--glow: rgba(168, 85, 247, 0.2);">
+        <div class="project-bg" style="background: radial-gradient(circle at 50% 50%, rgba(168, 85, 247, 0.3), transparent 50%);"></div>
+        <div class="project-header">
+          <span class="project-number">10</span>
+          <div class="project-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="project-content">
+          <span class="project-tag"> Robotics</span>
+          <h3>Smart Car Control</h3>
+          <p>Arduino-based smart car system with mobile app for remote control. Integrated sensors provide automated obstacle detection, enhancing robotics functionality and user experience.</p>
+          <div class="project-tech">
+            <span>Arduino</span><span>Sensors</span><span>Mobile App</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card normal reveal" data-category="iot" style="--glow: rgba(247, 147, 30, 0.2);">
+        <div class="project-bg" style="background: radial-gradient(circle at 50% 50%, rgba(247, 147, 30, 0.3), transparent 50%);"></div>
+        <div class="project-header">
+          <span class="project-number">11</span>
+          <div class="project-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="project-content">
+          <span class="project-tag">🪟 Automation</span>
+          <h3>Curtain Control System</h3>
+          <p>Automated curtain system using PIC microcontroller with mobile app integration. Supports both manual and automated control for smart home convenience.</p>
+          <div class="project-tech">
+            <span>PIC MCU</span><span>Mobile App</span><span>Automation</span>
+          </div>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
 
 <section id="skills">
   <div class="container">
-    <div class="sec-head reveal">
-      <div><div class="sec-label"><i class="fas fa-chart-bar"></i> كفاءاتي</div>
-      <h2 class="sec-title">المهارات <span>والأنظمة</span></h2></div>
-      <div class="sec-num">04</div>
+    <div class="section-header reveal">
+      <div class="section-label">Skills & Expertise</div>
+      <h2 class="section-title">A versatile toolkit for <span class="gradient">modern digital challenges</span></h2>
     </div>
-    <div class="skills-grid">
-      <div class="reveal">
-        <div class="skill-row"><div class="skill-top"><span>المحاسبة الطبية (عيادات ومستشفيات)</span><span class="skill-pct">95%</span></div><div class="skill-track"><div class="skill-fill" data-w="95"></div></div></div>
-        <div class="skill-row"><div class="skill-top"><span>ضريبة القيمة المضافة و ZATCA</span><span class="skill-pct">92%</span></div><div class="skill-track"><div class="skill-fill" data-w="92"></div></div></div>
-        <div class="skill-row"><div class="skill-top"><span>Microsoft Excel (تقارير ومطابقات)</span><span class="skill-pct">93%</span></div><div class="skill-track"><div class="skill-fill" data-w="93"></div></div></div>
-        <div class="skill-row"><div class="skill-top"><span>إعداد التقارير المالية</span><span class="skill-pct">90%</span></div><div class="skill-track"><div class="skill-fill" data-w="90"></div></div></div>
-        <div class="skill-row"><div class="skill-top"><span>الإقفال الشهري والتسويات</span><span class="skill-pct">92%</span></div><div class="skill-track"><div class="skill-fill" data-w="92"></div></div></div>
-        <div class="skill-row"><div class="skill-top"><span>نظام Odoo</span><span class="skill-pct">85%</span></div><div class="skill-track"><div class="skill-fill" data-w="85"></div></div></div>
-      </div>
-      <div class="reveal">
-        <div class="tools-title">الأنظمة التي أعمل بها</div>
-        <div class="tools-grid">
-          <div class="tool"><i class="fas fa-laptop-code"></i> Odoo ERP</div>
-          <div class="tool"><i class="fas fa-calculator"></i> نظام الشامل</div>
-          <div class="tool"><i class="fas fa-stethoscope"></i> بلال سوفتوير</div>
-          <div class="tool"><i class="fas fa-table"></i> Excel المتقدم</div>
-        </div>
-        <div class="tools-title">مهارات إضافية</div>
-        <div class="chips">
-          <span class="chip">الفوترة الإلكترونية</span>
-          <span class="chip">شركات التأمين</span>
-          <span class="chip">تمارا والتقسيط</span>
-          <span class="chip">القيود اليومية</span>
-          <span class="chip">المطابقات البنكية</span>
-          <span class="chip">المراجعة الضريبية</span>
-          <span class="chip">حسابات الموردين والعملاء</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 
-<section id="process">
-  <div class="container">
-    <div class="sec-head reveal">
-      <div><div class="sec-label"><i class="fas fa-route"></i> منهجية العمل</div>
-      <h2 class="sec-title">طريقة <span>شغلي</span></h2></div>
-      <div class="sec-num">05</div>
-    </div>
-    <div class="steps">
-      <div class="step reveal"><i class="fas fa-search"></i><h4>تحليل وتأسيس</h4><p>دراسة نشاط المنشأة وبناء دليل الحسابات والنظام المحاسبي المناسب.</p></div>
-      <div class="step reveal"><i class="fas fa-pen"></i><h4>تسجيل يومي دقيق</h4><p>تسجيل القيود اليومية للإيرادات والمصروفات أولًا بأول بدون ترحيل.</p></div>
-      <div class="step reveal"><i class="fas fa-lock"></i><h4>إقفال وتسويات</h4><p>إقفال شهري منظم مع مطابقة البنوك والتسويات والاستحقاقات.</p></div>
-      <div class="step reveal"><i class="fas fa-chart-pie"></i><h4>تقارير والتزام</h4><p>تقارير مالية واضحة وإقرارات ضريبية في مواعيدها بدون مخالفات.</p></div>
+    <div class="skills-wrapper">
+      <div class="skill-category reveal">
+        <h3><i class="fas fa-bullhorn"></i> Digital Marketing</h3>
+        <div class="skill-list">
+          <div class="skill-chip"><i class="fab fa-google"></i> Google Ads</div>
+          <div class="skill-chip"><i class="fab fa-facebook"></i> Meta Ads</div>
+          <div class="skill-chip"><i class="fab fa-tiktok"></i> TikTok Ads</div>
+          <div class="skill-chip"><i class="fas fa-search"></i> SEO</div>
+          <div class="skill-chip"><i class="fas fa-chart-line"></i> Analytics</div>
+          <div class="skill-chip"><i class="fas fa-bullseye"></i> Campaign Strategy</div>
+          <div class="skill-chip"><i class="fas fa-rotate"></i> Retargeting</div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3><i class="fas fa-code"></i> Development</h3>
+        <div class="skill-list">
+          <div class="skill-chip"><i class="fas fa-mobile"></i> Flutter</div>
+          <div class="skill-chip"><i class="fas fa-code"></i> Dart</div>
+          <div class="skill-chip"><i class="fas fa-server"></i> Firebase</div>
+          <div class="skill-chip"><i class="fas fa-link"></i> REST APIs</div>
+          <div class="skill-chip"><i class="fab fa-php"></i> PHP</div>
+          <div class="skill-chip"><i class="fas fa-database"></i> MySQL</div>
+          <div class="skill-chip"><i class="fab fa-html5"></i> HTML/CSS</div>
+          <div class="skill-chip"><i class="fab fa-java"></i> Java</div>
+          <div class="skill-chip"><i class="fas fa-cube"></i> OOP</div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3><i class="fas fa-microchip"></i> IoT & Embedded</h3>
+        <div class="skill-list">
+          <div class="skill-chip"><i class="fas fa-memory"></i> Arduino</div>
+          <div class="skill-chip"><i class="fab fa-raspberry-pi"></i> Raspberry Pi</div>
+          <div class="skill-chip"><i class="fas fa-microchip"></i> PIC MCU</div>
+          <div class="skill-chip"><i class="fab fa-linux"></i> Linux</div>
+          <div class="skill-chip"><i class="fas fa-network-wired"></i> CCNA</div>
+          <div class="skill-chip"><i class="fas fa-wifi"></i> Bluetooth/Wi-Fi</div>
+          <div class="skill-chip"><i class="fas fa-robot"></i> Automation</div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <h3><i class="fas fa-tools"></i> Tools & Workflow</h3>
+        <div class="skill-list">
+          <div class="skill-chip"><i class="fab fa-git-alt"></i> Git & GitHub</div>
+          <div class="skill-chip"><i class="fas fa-fire"></i> Firebase</div>
+          <div class="skill-chip"><i class="fas fa-terminal"></i> C++</div>
+          <div class="skill-chip"><i class="fas fa-file-excel"></i> MS Office</div>
+          <div class="skill-chip"><i class="fas fa-paint-brush"></i> UI Design</div>
+          <div class="skill-chip"><i class="fas fa-layer-group"></i> BLoC / MVVM</div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
 <section id="education">
   <div class="container">
-    <div class="sec-head reveal">
-      <div><div class="sec-label"><i class="fas fa-graduation-cap"></i> مؤهلاتي</div>
-      <h2 class="sec-title">التعليم <span>والتدريب</span></h2></div>
-      <div class="sec-num">06</div>
+    <div class="section-header reveal">
+      <div class="section-label">Education</div>
+      <h2 class="section-title">Academic <span class="gradient">background</span></h2>
     </div>
-    <div class="edu-main reveal">
-      <div>
-        <h3>بكالوريوس تجارة — شعبة محاسبة (قسم اللغة الإنجليزية)</h3>
-        <div class="org">جامعة المنصورة — التقدير: جيد (79%)</div>
+
+    <div class="education-grid">
+      
+      <div class="service-card education-main reveal">
+        <div class="education-main-content">
+          <div class="service-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="education-main-details">
+            <span class="project-tag">🎓 Bachelor's Degree</span>
+            <h3>B.Sc. in Information & Communication Technology (ICT)</h3>
+            <p class="education-year">2020 — 2024</p>
+            <p class="education-university">
+              <strong>New Cairo Technological University</strong>
+            </p>
+            <p>Specialized in <strong style="color: var(--accent-3);">IoT, Embedded Systems, and Mobile Application Development</strong>. Built multiple graduation projects combining hardware and software, including smart waste management systems, smart home automation, and mobile applications. Gained hands-on experience in Arduino, Raspberry Pi, PIC microcontrollers, Linux, and Flutter framework.</p>
+            <div class="service-tags" style="margin-top: 20px;">
+              <span>IoT</span>
+              <span>Embedded Systems</span>
+              <span>Mobile Apps</span>
+              <span>Arduino</span>
+              <span>Raspberry Pi</span>
+              <span>Flutter</span>
+              <span>Linux</span>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="edu-year">2022</div>
-    </div>
-    <div class="crs-grid">
-      <div class="crs reveal"><i class="fas fa-calculator"></i><h4>أساسيات المحاسبة</h4><div class="org">Corporate Finance Institute</div><p>التقارير المالية وتحليل البيانات المحاسبية — مايو 2021</p></div>
-      <div class="crs reveal"><i class="fas fa-headset"></i><h4>مهارات خدمة العملاء</h4><div class="org">الغرفة التجارية الأمريكية</div><p>التواصل الاحترافي وإدارة شكاوى العملاء — سبتمبر 2021</p></div>
-      <div class="crs reveal"><i class="fas fa-laptop"></i><h4>إتقان Microsoft Office</h4><div class="org">Excel · Word · PowerPoint</div><p>كفاءة عالية في العمل الإداري والتقارير — أغسطس 2021</p></div>
-      <div class="crs reveal"><i class="fas fa-university"></i><h4>البرنامج الافتراضي المصرفي</h4><div class="org">بنك HSBC</div><p>الخدمات المصرفية العالمية واستراتيجيات العملاء — يوليو 2020</p></div>
-      <div class="crs reveal"><i class="fas fa-landmark"></i><h4>تدريب مصرفي مكثف</h4><div class="org">بنك CIB وبنك مصر</div><p>المنتجات المصرفية وعمليات الفروع — 2018 إلى 2019</p></div>
+
+      <div class="service-card cert-card reveal">
+        <div class="service-icon" style="background: var(--gradient-2);"><i class="fas fa-certificate"></i></div>
+        <span class="project-tag">2023</span>
+        <h3>Flutter Advanced</h3>
+        <p>BLoC & MVVM Patterns — Professional certification in advanced state management and clean architecture for scalable Flutter applications.</p>
+      </div>
+
+      <div class="service-card cert-card reveal">
+        <div class="service-icon" style="background: var(--gradient-3);"><i class="fas fa-certificate"></i></div>
+        <span class="project-tag">2023</span>
+        <h3>Flutter & Dart Complete</h3>
+        <p>Comprehensive development course covering Dart programming, Flutter framework, Firebase integration, API handling, and full-stack mobile development.</p>
+      </div>
+
     </div>
   </div>
 </section>
 
-<section id="contact">
+<section class="contact" id="contact">
   <div class="container">
-    <div class="sec-label reveal"><i class="fas fa-paper-plane"></i> خطوة واحدة تفصلنا</div>
-    <h2 class="reveal">جاهز أضيف قيمة <span>لفريقكم</span></h2>
-    <p class="sub reveal">انضممت فورًا، والتزمت ضريبيًا، وأمسكت الدفاتر بدقة — تواصل معي الآن وخلّ أرقام منشأتك الطبية في أيدٍ أمينة.</p>
-    <div class="contact-btns reveal">
-      <a href="tel:0578910883" class="btn btn-accent"><i class="fas fa-phone"></i> 0578910883</a>
-      <a href="https://wa.me/966578910883" class="btn btn-pine" style="background:#fff;color:var(--pine)"><i class="fab fa-whatsapp"></i> واتساب مباشر</a>
-      <a href="mailto:mohamedhassib6@gmail.com" class="btn btn-line" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.35)"><i class="fas fa-envelope"></i> mohamedhassib6@gmail.com</a>
-    </div>
-    <div class="contact-info reveal">
-      <span><i class="fas fa-map-marker-alt"></i> الدمام، المملكة العربية السعودية</span>
-      <span><i class="fas fa-bolt"></i> متاح للعمل فورًا</span>
-      <span><i class="fas fa-city"></i> أرغب بالعمل في جدة</span>
+    <div class="reveal">
+      <h2 class="contact-title">Let's build something <span class="gradient">great together</span></h2>
+      <p class="contact-desc">
+        Whether you need a mobile app, a digital marketing campaign, SEO boost, or an IoT solution — I'm here to help your business grow. Let's talk!
+      </p>
+      <a href="mailto:mohamedradwan2800@gmail.com" class="btn btn-primary">
+        <i class="fas fa-paper-plane"></i> Start a Project
+      </a>
+
+      <div class="contact-links">
+        <a href="mailto:mohamedradwan2800@gmail.com" class="contact-link">
+          <i class="fas fa-envelope"></i> mohamedradwan2800@gmail.com
+        </a>
+        <a href="tel:+201148875106" class="contact-link">
+          <i class="fas fa-phone"></i> +20 101 969 1450
+        </a>
+        <a href="https://www.linkedin.com/in/mohamed-radwan-7b9a37280" target="_blank" class="contact-link">
+          <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+        <a href="https://github.com/Mohamedradwan28" target="_blank" class="contact-link">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+      </div>
     </div>
   </div>
 </section>
 
-<footer>© 2026 <b>محمد حسيب</b> — جميع الحقوق محفوظة</footer>
+<footer>
+  <p>© 2026 Mohamed Mosbah Radwan — Crafted with <span>♥</span> in Cairo, Egypt</p>
+</footer>
 
 <script>
-const obs = new IntersectionObserver(es => es.forEach(e => {
-  if (e.isIntersecting) {
-    e.target.classList.add('in');
-    e.target.querySelectorAll('.skill-fill').forEach(f => f.style.width = f.dataset.w + '%');
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      document.getElementById('loader').classList.add('hidden');
+    }, 1500);
+  });
+
+  const dot = document.getElementById('cursorDot');
+  const ring = document.getElementById('cursorRing');
+  let mx = 0, my = 0, rx = 0, ry = 0;
+
+  document.addEventListener('mousemove', (e) => {
+    mx = e.clientX; my = e.clientY;
+    dot.style.left = mx + 'px';
+    dot.style.top = my + 'px';
+  });
+
+  function animateRing() {
+    rx += (mx - rx) * 0.15;
+    ry += (my - ry) * 0.15;
+    ring.style.left = rx + 'px';
+    ring.style.top = ry + 'px';
+    requestAnimationFrame(animateRing);
   }
-}), {threshold:.15});
-document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+  animateRing();
+
+  document.querySelectorAll('a, button, .service-card, .project-card, .skill-chip, .btn').forEach(el => {
+    el.addEventListener('mouseenter', () => ring.classList.add('hover'));
+    el.addEventListener('mouseleave', () => ring.classList.remove('hover'));
+  });
+
+  const canvas = document.getElementById('particles');
+  const ctx = canvas.getContext('2d');
+  let particles = [];
+
+  function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+  }
+  resizeCanvas();
+  window.addEventListener('resize', resizeCanvas);
+
+  class Particle {
+    constructor() {
+      this.x = Math.random() * canvas.width;
+      this.y = Math.random() * canvas.height;
+      this.vx = (Math.random() - 0.5) * 0.3;
+      this.vy = (Math.random() - 0.5) * 0.3;
+      this.size = Math.random() * 1.5 + 0.5;
+      this.opacity = Math.random() * 0.5 + 0.1;
+    }
+    update() {
+      this.x += this.vx;
+      this.y += this.vy;
+      if (this.x < 0 || this.x > canvas.width) this.vx *= -1;
+      if (this.y < 0 || this.y > canvas.height) this.vy *= -1;
+    }
+    draw() {
+      ctx.beginPath();
+      ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(255, 107, 53, ${this.opacity})`;
+      ctx.fill();
+    }
+  }
+
+  for (let i = 0; i < 60; i++) particles.push(new Particle());
+
+  function connectParticles() {
+    for (let i = 0; i < particles.length; i++) {
+      for (let j = i + 1; j < particles.length; j++) {
+        const dx = particles[i].x - particles[j].x;
+        const dy = particles[i].y - particles[j].y;
+        const dist = Math.sqrt(dx * dx + dy * dy);
+        if (dist < 120) {
+          ctx.beginPath();
+          ctx.moveTo(particles[i].x, particles[i].y);
+          ctx.lineTo(particles[j].x, particles[j].y);
+          ctx.strokeStyle = `rgba(255, 107, 53, ${0.1 * (1 - dist / 120)})`;
+          ctx.lineWidth = 0.5;
+          ctx.stroke();
+        }
+      }
+    }
+  }
+
+  function animateParticles() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    particles.forEach(p => { p.update(); p.draw(); });
+    connectParticles();
+    requestAnimationFrame(animateParticles);
+  }
+  animateParticles();
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('active');
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const projectCards = document.querySelectorAll('.project-card');
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const filter = btn.dataset.filter;
+
+      projectCards.forEach(card => {
+        if (filter === 'all' || card.dataset.category === filter) {
+          card.style.display = 'flex';
+          card.style.animation = 'fadeInUp 0.5s';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  });
+
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+      document.getElementById('navLinks').classList.remove('active');
+    });
+  });
 </script>
+
 </body>
 </html>
